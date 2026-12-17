@@ -1,0 +1,20 @@
+# Corrected Molecular Docking Validation
+
+
+
+**Protein:** Human HCK  
+**PDB structure:** 1QCF  
+**Receptor:** HCK_corrected.pdbqt  
+**Ligand:** PP1  
+**Docking software:** AutoDock Vina 1.2.7
+
+**Best binding affinity:** -9.208 kcal/mol
+
+**Redocking validation:**
+- Original ligand: PP1_crystal.pdb
+- Redocked ligand: PP1_redocked_corrected1.sdf
+- RMSD: 0.324344 Å
+
+**Interpretation:** The low RMSD indicates excellent agreement between the experimentally observed PP1 binding pose and the predicted docking pose.
+
+**Limitation:** Redocking validates pose reproduction under this computational setup. It does not establish biological activity or therapeutic efficacy against endometriosis. The receptor uses an approximate unphosphorylated TYR527 model.

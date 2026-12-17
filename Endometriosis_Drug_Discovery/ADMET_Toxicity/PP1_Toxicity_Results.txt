@@ -1,0 +1,139 @@
+PP1 – IN SILICO TOXICITY PREDICTION
+====================================
+
+1. TOOL AND COMPOUND DETAILS
+----------------------------
+Tool: ProTox 3.0
+Compound: PP1
+PubChem CID: 1400
+SMILES: CC1=CC=C(C=C1)C2=NN(C3=NC=NC(=C23)N)C(C)(C)C
+Molecular formula: C16H19N5
+Molecular weight: 281.36 g/mol
+
+2. ACUTE TOXICITY PREDICTION
+----------------------------
+Predicted LD50: 1000 mg/kg
+Predicted toxicity class: 4
+Average similarity: 59.58%
+Prediction accuracy: 67.38%
+
+Note: LD50 is a computational estimate of acute toxicity, not a safe human dose.
+
+3. MOLECULAR PROPERTIES
+-----------------------
+Molecular weight: 281.36 g/mol
+Hydrogen bond acceptors: 4
+Hydrogen bond donors: 1
+Number of atoms: 21
+Number of bonds: 23
+Rotatable bonds: 2
+Molecular refractivity: 85.70
+Topological polar surface area (TPSA): 69.62 Å²
+LogP: 3.72
+
+4. ORGAN TOXICITY
+-----------------
+Endpoint                 Prediction    Model score
+Hepatotoxicity           Inactive      0.51
+Neurotoxicity            Active        0.74
+Nephrotoxicity           Inactive      0.87
+Respiratory toxicity     Active        0.55
+Cardiotoxicity           Inactive      0.93
+
+5. TOXICITY ENDPOINTS
+---------------------
+Endpoint                 Prediction    Model score
+Carcinogenicity          Active        0.68
+Immunotoxicity           Inactive      0.98
+Mutagenicity             Active        0.58
+Cytotoxicity             Inactive      0.86
+BBB-barrier              Active        0.74
+Ecotoxicity              Active        0.60
+Clinical toxicity        Active        0.62
+Nutritional toxicity     Inactive      0.69
+
+6. TOX21 NUCLEAR RECEPTOR SIGNALLING PATHWAYS
+---------------------------------------------
+Endpoint                                      Prediction    Model score
+Aryl hydrocarbon receptor (AhR)                Inactive      0.54
+Androgen receptor (AR)                         Inactive      0.99
+Androgen receptor ligand-binding domain       Inactive      0.98
+Aromatase                                      Inactive      0.70
+Estrogen receptor alpha (ER)                  Inactive      0.80
+Estrogen receptor ligand-binding domain       Inactive      0.97
+PPAR-gamma                                     Inactive      0.97
+
+7. TOX21 STRESS RESPONSE PATHWAYS
+---------------------------------
+Endpoint                                      Prediction    Model score
+Nrf2/ARE                                       Inactive      0.93
+Heat shock response element (HSE)              Inactive      0.93
+Mitochondrial membrane potential (MMP)         Inactive      0.76
+p53                                            Inactive      0.86
+ATAD5                                          Inactive      0.83
+
+8. MOLECULAR INITIATING EVENTS
+------------------------------
+Endpoint                                      Prediction    Model score
+Thyroid hormone receptor alpha (THR-alpha)     Inactive      0.98
+Thyroid hormone receptor beta (THR-beta)       Inactive      0.84
+Transthyretin (TTR)                            Inactive      0.87
+Ryanodine receptor (RYR)                       Inactive      0.97
+GABA receptor (GABAR)                          Inactive      0.65
+NMDA receptor (NMDAR)                          Inactive      0.97
+AMPA receptor (AMPAR)                          Inactive      1.00
+Kainate receptor (KAR)                         Inactive      1.00
+Acetylcholinesterase (AChE)                    Inactive      0.84
+Constitutive androstane receptor (CAR)         Inactive      1.00
+Pregnane X receptor (PXR)                      Active        0.58
+NADH-quinone oxidoreductase (NADHOX)            Inactive      0.97
+Voltage-gated sodium channel (VGSC)            Inactive      0.75
+Na+/I- symporter (NIS)                         Inactive      0.81
+
+9. CYTOCHROME P450 METABOLISM
+-----------------------------
+Endpoint       Prediction    Model score
+CYP1A2         Inactive      0.55
+CYP2C19        Inactive      0.67
+CYP2C9         Inactive      0.70
+CYP2D6         Active        0.51
+CYP3A4         Inactive      0.51
+CYP2E1         Inactive      0.96
+
+10. INTERPRETATION
+------------------
+ProTox 3.0 predicted an LD50 of 1000 mg/kg and toxicity class 4 for PP1.
+
+The model predicted active results for neurotoxicity, respiratory toxicity,
+carcinogenicity, mutagenicity, BBB-barrier, ecotoxicity, clinical toxicity,
+PXR and CYP2D6 endpoints. The remaining listed endpoints were predicted
+inactive.
+
+These findings identify computational toxicity-related alerts that require
+further investigation. The carcinogenicity and mutagenicity alerts are
+particularly important and should not be ignored.
+
+BBB-barrier activity is not automatically evidence of toxicity. It is a
+blood-brain-barrier-related model endpoint and should be interpreted
+carefully. Likewise, the CYP2D6 result does not by itself establish enzyme
+inhibition or a clinical drug interaction.
+
+11. LIMITATIONS
+---------------
+- All results are computational predictions, not experimentally confirmed
+  findings.
+- Average similarity and prediction accuracy are model-level indicators;
+  they do not guarantee that an individual prediction is correct.
+- An "Active" prediction does not prove that PP1 causes the corresponding
+  toxic effect in humans.
+- The predicted LD50 is not a safe or recommended human dose.
+- Further computational assessment and experimental validation are needed
+  before making conclusions about PP1 safety.
+
+OVERALL CONCLUSION
+------------------
+PP1 showed several predicted toxicity-related alerts in ProTox 3.0.
+These findings should be considered alongside the molecular docking and
+SwissADME results. The predictions do not establish that PP1 is safe or
+effective as a treatment. Its therapeutic potential and safety remain
+unconfirmed.

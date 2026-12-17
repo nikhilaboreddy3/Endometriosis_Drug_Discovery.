@@ -1,0 +1,28 @@
+
+receptor = HCK_corrected.pdbqt
+
+ligand = PP1.pdbqt
+
+
+
+center_x = 24.860
+
+center_y = 30.713
+
+center_z = 40.718
+
+
+
+size_x = 20
+
+size_y = 20
+
+size_z = 20
+
+
+
+exhaustiveness = 16
+
+num_modes = 9
+
+energy_range = 3

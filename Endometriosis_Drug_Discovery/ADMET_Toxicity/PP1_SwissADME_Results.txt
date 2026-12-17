@@ -1,0 +1,101 @@
+SwissADME Analysis of PP1
+
+Compound: PP1
+
+PubChem CID: 1400
+
+Physicochemical Properties
+
+
+
+Molecular formula: C16H19N5
+
+
+Molecular weight: 281.36 g/mol
+
+
+Hydrogen bond acceptors: 3
+
+
+Hydrogen bond donors: 1
+
+
+TPSA: 69.62 Ų
+
+
+Consensus LogP: 2.55
+
+
+Rotatable bonds: 2
+
+Pharmacokinetic Predictions
+
+
+
+GI absorption: High
+
+
+BBB permeant: Yes
+
+
+P-glycoprotein substrate: Yes
+
+
+CYP1A2 inhibition: Yes
+
+
+CYP2C19, CYP2C9, CYP2D6 and CYP3A4 inhibition: No
+
+Drug-likeness
+
+
+Lipinski: Pass (0 violations)
+
+
+Ghose: Pass
+
+
+Veber: Pas
+s
+
+Egan: Pass
+
+
+Muegge: Pass
+
+
+Bioavailability score: 0.55
+
+Medicinal Chemistry
+
+
+PAINS alerts: 0
+
+
+Brenk alerts: 0
+
+
+Lead-likeness: Yes
+
+
+Synthetic accessibility: 2.76
+
+Solubility
+
+
+ESOL: -3.71 (Soluble)
+
+
+Ali: -3.87 (Soluble)
+
+
+SILICOS-IT: -5.10 (Moderately soluble)
+
+Conclusion
+
+
+PP1 shows favourable predicted drug-likeness and several promising ADME properties. Potential CYP1A2 inhibition and P-glycoprotein substrate status require further investigation. These computational predictions do not establish safety, efficacy or clinical suitability.
+
+
+
+Software: SwissADME
